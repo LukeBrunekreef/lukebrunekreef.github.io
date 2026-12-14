@@ -3,8 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio-overzicht van de stage bij iConfigure.">
-  <title>Stage iConfigure | Luke Brunekreef</title>
+  <meta name="description" content="Een overzicht van het werk van Luke Brunekreef tijdens zijn stage bij iConfigure, met configuratoren, 3D-modellen en ontwerpwerk.">
+  <title>Stage iConfigure | Projecten van Luke Brunekreef</title>
+  <link rel="canonical" href="https://lukebrunekreef.github.io/stage-iconfigure.html">
+  <meta property="og:title" content="Stage iConfigure | Projecten van Luke Brunekreef">
+  <meta property="og:description" content="Een overzicht van het werk van Luke Brunekreef tijdens zijn stage bij iConfigure, met configuratoren, 3D-modellen en ontwerpwerk.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lukebrunekreef.github.io/stage-iconfigure.html">
+  <meta property="og:image" content="https://lukebrunekreef.github.io/assets/stage-iconfigure/iCon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -12,12 +19,16 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="site-logo" href="index.html" aria-label="Luke Brunekreef, home">LB<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <button class="menu-toggle" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+      </button>
       <nav class="site-nav" id="site-nav" aria-label="Hoofdnavigatie">
         <a href="projects.html#projects">Projecten</a>
-        <a class="active" href="#internship-projects" aria-current="page">Stage iConfigure</a>
-        <a href="projects.html#cv">CV</a>
-        <a href="projects.html#about">Over mij</a>
+        <a href="stage-iconfigure.html">Stage iConfigure</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
@@ -31,95 +42,113 @@
 
     <section class="section container" id="internship-projects" aria-label="Projecten tijdens mijn stage bij iConfigure">
       <div class="internship-projects">
+        <article class="project-card internship-project"><div class="project-info internship-info"><h2 class="project-title">Blogposts</h2><p>Voor verschillende blogposts op de website van iConfigure heb ik de hero-afbeeldingen ontworpen. Daarbij heb ik ook een korte introductie geschreven die uitlegt wat de bijbehorende configurator doet en welke mogelijkheden deze de klant biedt.</p></div><div class="internship-gallery gallery-grid" role="group" aria-label="Blogposts en Woodlux"><figure class="gallery-item"><img src="assets/stage-iconfigure/blogposts/blogposts_pagina.png" alt="Pagina met blogposts" loading="lazy"></figure><figure class="gallery-item"><img src="assets/stage-iconfigure/blogposts/woodlux.png" alt="Woodlux-webpagina" loading="lazy"></figure></div></article>
         <article class="project-card internship-project">
           <div class="project-info internship-info">
-            <h2 class="project-title">Project 1: projecttitel volgt</h2>
-            <p>Beschrijving volgt.</p>
-          </div>
-          <div class="internship-gallery gallery-featured" role="group" aria-label="Mediagalerij project 1">
-            <figure class="project-image project-placeholder gallery-item gallery-primary" role="img" aria-label="Project 1 hoofdbeeld volgt">Project 1: hoofdbeeld volgt</figure>
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 1 ondersteunend beeld 1 volgt">Project 1: beeld 2 volgt</figure>
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 1 ondersteunend beeld 2 volgt">Project 1: beeld 3 volgt</figure>
-          </div>
-        </article>
-        <article class="project-card internship-project">
-          <div class="project-info internship-info">
-            <h2 class="project-title">Project 2: projecttitel volgt</h2>
-            <p>Beschrijving volgt.</p>
+            <h2 class="project-title">AE Zonwering-configurator</h2>
+            <p>Voor de zonweringconfigurator van AE Zonwering heb ik een groot deel van de functionaliteit opgebouwd met Verge3D Puzzles. Dit omvat onder andere de verschillende zonweringmodellen en de opties voor kleur, ontwerp en formaat. De 3D-scène en iconen zijn gemaakt door mijn mede-stagiair Bieke.</p>
           </div>
           <div class="internship-gallery gallery-grid" role="group" aria-label="Mediagalerij project 2">
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 2 beeld 1 volgt">Project 2: beeld 1 volgt</figure>
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 2 beeld 2 volgt">Project 2: beeld 2 volgt</figure>
+            <figure class="project-image gallery-item gallery-centered"><img src="assets/ae_zonwering_configurator/zonwering_configurator.webp" alt="AE Zonwering-configurator met zonweringmodel en opties" loading="lazy"></figure>
+            <figure class="project-image gallery-item gallery-video-item"><video controls preload="none" playsinline aria-label="Demonstratie van de AE Zonwering-configurator"><source src="assets/ae_zonwering_configurator/zonwering_configurator_showcase.mp4" type="video/mp4">Je browser ondersteunt deze video niet.</video></figure>
           </div>
         </article>
         <article class="project-card internship-project">
           <div class="project-info internship-info">
-            <h2 class="project-title">Project 3: projecttitel volgt</h2>
-            <p>Beschrijving volgt.</p>
+            <h2 class="project-title">BVDS-configurator</h2>
+            <p>Voor Binnendeuren van Staal heb ik verschillende iconen ontworpen, waaronder iconen voor de beschikbare handgrepen.</p>
           </div>
-          <div class="internship-gallery gallery-video" role="group" aria-label="Mediagalerij project 3">
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Videoplaceholder voor project 3">Project 3: video volgt</figure>
+          <div class="icon-gallery" role="group" aria-label="Iconen voor configuratoropties van Binnendeuren van Staal">
+            <figure class="gallery-item"><img src="assets/stage-iconfigure/configurator_bvds/plattegreep_icon.png" alt="Plaatgreep configuratie-icoon voor BVDS" loading="lazy"></figure>
+            <figure class="gallery-item"><img src="assets/stage-iconfigure/configurator_bvds/trekstang_rond_icon.png" alt="Ronde trekstang configuratie-icoon voor BVDS" loading="lazy"></figure>
+            <figure class="gallery-item"><img src="assets/stage-iconfigure/configurator_bvds/trekstang_vierkant_icon.png" alt="Vierkante trekstang configuratie-icoon voor BVDS" loading="lazy"></figure>
+          </div>
+          <div class="project-info internship-info internship-subproject-info">
+            <p>Daarnaast heb ik meerdere 3D-modellen gemaakt van verschillende vlakverdelingen. Hierbij heb ik gewerkt aan zowel de visuele presentatie als de weergave van de beschikbare opties.</p>
+          </div>
+          <div class="internship-gallery gallery-grid" role="group" aria-label="Videogalerij Binnendeuren van Staal">
+            <figure class="project-image gallery-item gallery-video-item"><video controls preload="none" playsinline aria-label="Demonstratie van de BVDS-configurator"><source src="assets/stage-iconfigure/configurator_bvds/bvds_configurator.mp4" type="video/mp4">Je browser ondersteunt deze video niet.</video></figure>
           </div>
         </article>
         <article class="project-card internship-project">
           <div class="project-info internship-info">
-            <h2 class="project-title">Project 4: projecttitel volgt</h2>
-            <p>Beschrijving volgt.</p>
+            <h2 class="project-title">Eurostretch-configurator</h2>
+            <p>Voor de tentconfigurator van Eurostretch heb ik verschillende opties voor tentpalen gemodelleerd. Daarbij heb ik bewust gekozen voor een eenvoudige topology en een beperkt aantal faces. Omdat het vervormen van het tentdoek veel rekenkracht vraagt, helpt een efficiënt model om de prestaties van de configurator te behouden.</p>
           </div>
           <div class="internship-gallery gallery-grid" role="group" aria-label="Mediagalerij project 4">
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 4 beeld 1 volgt">Project 4: beeld 1 volgt</figure>
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 4 beeld 2 volgt">Project 4: beeld 2 volgt</figure>
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 4 beeld 3 volgt">Project 4: beeld 3 volgt</figure>
+            <figure class="project-image gallery-item gallery-video-item"><video controls preload="none" playsinline aria-label="Schermopname van de Eurostretch-configurator"><source src="assets/stage-iconfigure/configurator_eurostretch/configurator_eurostretch.mp4" type="video/mp4">Je browser ondersteunt deze video niet.</video></figure>
+            <figure class="gallery-item gallery-centered"><img src="assets/stage-iconfigure/configurator_eurostretch/tentpalen_models.png" alt="3D-modellen van tentpalen voor Eurostretch" loading="lazy"></figure>
           </div>
         </article>
         <article class="project-card internship-project">
           <div class="project-info internship-info">
-            <h2 class="project-title">Project 5: projecttitel volgt</h2>
-            <p>Beschrijving volgt.</p>
+            <h2 class="project-title">Firma Hout en Staal</h2>
+            <p>Voor Firma Hout en Staal heb ik gewerkt aan een update van de tafelconfigurator en aan een prototype voor een trapleuningconfigurator.</p>
+            <p>Voor de tafelconfigurator heb ik nieuwe 3D-modellen gemaakt voor de pootopties Axel, Dio, Broek, Surf en Kloof, en voor de afwerking Facet.</p>
           </div>
-          <div class="internship-gallery gallery-featured" role="group" aria-label="Mediagalerij project 5">
-            <figure class="project-image project-placeholder gallery-item gallery-primary" role="img" aria-label="Project 5 hoofdbeeld volgt">Project 5: hoofdbeeld volgt</figure>
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 5 ondersteunend beeld 1 volgt">Project 5: beeld 2 volgt</figure>
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 5 ondersteunend beeld 2 volgt">Project 5: beeld 3 volgt</figure>
+          <div class="internship-gallery gallery-grid" role="group" aria-label="Media voor de Firma Hout en Staal-tafelconfigurator">
+            <figure class="project-image gallery-item gallery-video-item"><video controls preload="none" playsinline aria-label="Demonstratie van de Firma Hout en Staal-configurator"><source src="assets/stage-iconfigure/configurator_firma_hout_en_staal/configurator_firma_hout_en_staal.mp4" type="video/mp4">Je browser ondersteunt deze video niet.</video></figure>
+            <figure class="gallery-item gallery-centered"><img src="assets/stage-iconfigure/configurator_firma_hout_en_staal/Screenshot%202026-01-23%20at%2011.38.42.png" alt="Screenshot van de Firma Hout en Staal-tafelconfigurator" loading="lazy"></figure>
+          </div>
+          <div class="project-info internship-info internship-subproject-info">
+            <p>Voor het prototype van de trapleuningconfigurator heb ik verschillende iconen ontworpen. Deze tonen onder andere de mogelijke steunen onder de trapleuning en de opties om een extra segment toe te voegen en de hoek daarvan in te stellen.</p>
+          </div>
+          <div class="icon-gallery" role="group" aria-label="Iconen voor de Firma Hout en Staal-trapleuningconfigurator">
+            <figure class="gallery-item"><img src="assets/stage-iconfigure/configurator_firma_hout_en_staal/steun_luxe_1.webp" alt="Luxe steunoptie voor de trapleuning" loading="lazy"></figure>
+            <figure class="gallery-item"><img src="assets/stage-iconfigure/configurator_firma_hout_en_staal/steun_standaard_1.webp" alt="Standaard steunoptie voor de trapleuning" loading="lazy"></figure>
+            <figure class="gallery-item"><img src="assets/stage-iconfigure/configurator_firma_hout_en_staal/trap_45.webp" alt="Trapleuningsegment met een hoek van 45 graden" loading="lazy"></figure>
+            <figure class="gallery-item"><img src="assets/stage-iconfigure/configurator_firma_hout_en_staal/trap_90_1.webp" alt="Trapleuningsegment met een hoek van 90 graden" loading="lazy"></figure>
           </div>
         </article>
         <article class="project-card internship-project">
           <div class="project-info internship-info">
-            <h2 class="project-title">Project 6: projecttitel volgt</h2>
-            <p>Beschrijving volgt.</p>
+            <h2 class="project-title">Haco Bedden-configurator</h2>
+            <p>Het modelleren van het ledikant Bowie was een van mijn eerste opdrachten bij iConfigure.</p>
           </div>
           <div class="internship-gallery gallery-grid" role="group" aria-label="Mediagalerij project 6">
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 6 beeld 1 volgt">Project 6: beeld 1 volgt</figure>
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 6 beeld 2 volgt">Project 6: beeld 2 volgt</figure>
+            <figure class="project-image gallery-item gallery-video-item"><video controls preload="none" playsinline aria-label="Schermopname van de Haco Bedden-configurator"><source src="assets/stage-iconfigure/configurator_haco_bedden/configurator_haco_bedden.mp4" type="video/mp4">Je browser ondersteunt deze video niet.</video></figure>
+            <figure class="gallery-item gallery-centered"><img src="assets/stage-iconfigure/configurator_haco_bedden/ledikant_model.png" alt="3D-model van een ledikant voor Haco Bedden" loading="lazy"></figure>
+          </div>
+          <div class="project-info internship-info internship-subproject-info">
+            <p>Daarnaast heb ik gewerkt aan de prijslogica van de configurator en twee iconen ontworpen voor de opties waarbij geen aanvullende keuze wordt gemaakt. Zo heb ik ervaring opgedaan met zowel 3D-modelleren als de technische werking van een configurator.</p>
+          </div>
+          <div class="icon-gallery" role="group" aria-label="Iconen voor opties in de Haco Bedden-configurator">
+            <figure class="gallery-item"><img src="assets/stage-iconfigure/configurator_haco_bedden/geen_topmatras.webp" alt="Bedoptie zonder topmatras" loading="lazy"></figure>
+            <figure class="gallery-item"><img src="assets/stage-iconfigure/configurator_haco_bedden/latten_bodem_geen_1.webp" alt="Bedbodemoptie voor Haco Bedden" loading="lazy"></figure>
           </div>
         </article>
         <article class="project-card internship-project">
           <div class="project-info internship-info">
-            <h2 class="project-title">Project 7: projecttitel volgt</h2>
-            <p>Beschrijving volgt.</p>
+            <h2 class="project-title">Zitmaxx-configurator</h2>
+            <p>Voor de Zitmaxx-configurator heb ik gewerkt aan het 3D-model van een bank, waarbij de zichtbaarheid van de stiknaad een belangrijk aandachtspunt was. In plaats van de naad volledig in het model te verwerken, heb ik een kleine herhalende 2D-texture gemaakt. Daarmee blijft de stiknaad zichtbaar zonder onnodig veel extra faces toe te voegen. Zo heb ik de visuele kwaliteit kunnen combineren met een efficiënt 3D-model.</p>
           </div>
-          <div class="internship-gallery gallery-video" role="group" aria-label="Mediagalerij project 7">
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Videoplaceholder voor project 7">Project 7: video volgt</figure>
+          <div class="internship-gallery gallery-grid" role="group" aria-label="Mediagalerij project 7">
+            <figure class="project-image gallery-item gallery-video-item"><video controls preload="none" playsinline aria-label="Schermopname van de Zitmaxx-configurator"><source src="assets/stage-iconfigure/configurator_zitmaxx/configurator_zitmaxx.mp4" type="video/mp4">Je browser ondersteunt deze video niet.</video></figure>
+            <figure class="gallery-item gallery-centered"><img src="assets/stage-iconfigure/configurator_zitmaxx/Screenshot%202026-01-23%20at%2011.37.22.png" alt="Screenshot van de Zitmaxx-configurator" loading="lazy"></figure>
           </div>
         </article>
         <article class="project-card internship-project">
           <div class="project-info internship-info">
-            <h2 class="project-title">Project 8: projecttitel volgt</h2>
-            <p>Beschrijving volgt.</p>
+            <h2 class="project-title">iConfigure-prijslijst</h2>
+            <p>Voor iConfigure heb ik een prijzenlijst ontworpen waarin alle benodigde informatie overzichtelijk is verwerkt. De opmaak combineert een zakelijke uitstraling met een aantrekkelijke presentatie, zodat klanten de informatie gemakkelijk kunnen terugvinden.</p>
           </div>
           <div class="internship-gallery gallery-grid" role="group" aria-label="Mediagalerij project 8">
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 8 beeld 1 volgt">Project 8: beeld 1 volgt</figure>
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 8 beeld 2 volgt">Project 8: beeld 2 volgt</figure>
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 8 beeld 3 volgt">Project 8: beeld 3 volgt</figure>
+            <figure class="gallery-item"><img src="assets/stage-iconfigure/iconfigure_prijzenlijst/iconfigure_prijzenlijst.png" alt="iConfigure-prijslijst" loading="lazy"></figure>
           </div>
         </article>
         <article class="project-card internship-project">
           <div class="project-info internship-info">
-            <h2 class="project-title">Project 9: projecttitel volgt</h2>
-            <p>Beschrijving volgt.</p>
+            <h2 class="project-title">Instagram-markiezenadvertentie</h2>
+            <p>Voor deze advertentie heb ik bestaande assets van iConfigure gecombineerd tot één samenhangend ontwerp. Het doel was om in één oogopslag duidelijk te maken wat iConfigure aanbiedt en de kijker te stimuleren om door te klikken naar de website.</p>
           </div>
           <div class="internship-gallery gallery-single" role="group" aria-label="Mediagalerij project 9">
-            <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Project 9 beeld volgt">Project 9: beeld volgt</figure>
+            <figure class="project-image gallery-item gallery-video-item"><video controls preload="none" playsinline aria-label="iConfigure-advertentie voor Instagram"><source src="assets/stage-iconfigure/mock-up_advertentie_voor_instagram/iConfigure_markiezen_advertentie.mp4" type="video/mp4">Je browser ondersteunt deze video niet.</video></figure>
+          </div>
+        </article>
+        <article class="project-card internship-project">
+          <div class="project-info internship-info"><h2 class="project-title">Writer’s Block-logoanimatie</h2><p>Tijdens een rustigere stagedag kreeg ik van mijn stagebegeleider de mogelijkheid om een logo-animatie te maken voor een persoonlijk project van hem. Ik heb deze opdracht aangegrepen om de videobewerker van Blender verder te verkennen en ervaring op te doen met het animeren en monteren van een logo.</p></div>
+          <div class="internship-gallery gallery-video" role="group" aria-label="Writer’s Block-logoanimatie">
+            <figure class="project-image gallery-item"><video controls preload="none" playsinline aria-label="Writer’s Block-logoanimatie"><source src="assets/stage-iconfigure/writers_block_logo_animatie/wb_redblack%20%281%29.mp4" type="video/mp4">Je browser ondersteunt deze video niet.</video></figure>
           </div>
         </article>
       </div>
@@ -130,6 +159,10 @@
     <div class="container footer-inner">
       <p>Luke Brunekreef</p>
       <a href="projects.html">Terug naar projecten</a>
+      <a class="footer-linkedin" href="https://www.linkedin.com/in/luke-brunekreef-989250144/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn-profiel van Luke Brunekreef (opent in nieuw tabblad)">
+        <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><circle cx="3.5" cy="3.5" r="1.5"></circle><path d="M2 6.5h3v9H2zM7 6.5h3v1.1c.6-.8 1.4-1.3 2.7-1.3 2.7 0 3.3 1.8 3.3 4v5.2h-3v-4.6c0-1.1-.1-2-1.5-2-1.3 0-1.6 1-1.6 2v4.6H7z"></path></svg>
+        <span>LinkedIn</span>
+      </a>
     </div>
   </footer>
 </body>

@@ -3,8 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AE Zonwering-configurator, een project uit de stage bij iConfigure.">
+  <meta name="description" content="Bekijk het werk van Luke Brunekreef aan de functionaliteit, productkeuzes en prijsberekening van de AE Zonwering-configurator.">
   <title>AE Zonwering-configurator | Luke Brunekreef</title>
+  <link rel="canonical" href="https://lukebrunekreef.github.io/ae-zonwering.html">
+  <meta property="og:title" content="AE Zonwering-configurator | Luke Brunekreef">
+  <meta property="og:description" content="Bekijk het werk van Luke Brunekreef aan de functionaliteit, productkeuzes en prijsberekening van de AE Zonwering-configurator.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lukebrunekreef.github.io/ae-zonwering.html">
+  <meta property="og:image" content="https://lukebrunekreef.github.io/assets/ae_zonwering_configurator/zonwering_configurator.webp">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -12,12 +19,16 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="site-logo" href="index.html" aria-label="Luke Brunekreef, home">LB<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <button class="menu-toggle" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+      </button>
       <nav class="site-nav" id="site-nav" aria-label="Hoofdnavigatie">
         <a href="projects.html#projects">Projecten</a>
         <a href="stage-iconfigure.html">Stage iConfigure</a>
-        <a href="projects.html#cv">CV</a>
-        <a href="projects.html#about">Over mij</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
@@ -26,10 +37,12 @@
     <section class="project-detail">
       <p class="eyebrow">Portfolio / Configurator</p>
       <h1>AE Zonwering-configurator</h1>
-      <p>Korte projectbeschrijving en context van de stage bij iConfigure volgt.</p>
-      <figure class="project-image project-placeholder project-detail-media project-video-placeholder" role="img" aria-label="Videoplaceholder voor de AE Zonwering-configurator">
-        Video-placeholder 16:9 — voeg hier later je videobestand in
-      </figure>
+      <p>Voor AE Zonwering heb ik gewerkt aan een 3D-configurator waarmee klanten hun zonwering konden samenstellen. Mijn belangrijkste bijdrage lag bij de technische opbouw en functionaliteit van de configurator.</p>
+      <p>Met behulp van Verge3D Puzzles heb ik een groot deel van de interactie opgebouwd. Dit omvatte onder andere het wisselen tussen verschillende zonweringmodellen en het instellen van kleuren, uitvoeringen en formaten. Daarnaast heb ik gewerkt aan de logica voor de prijsberekening, op basis van de prijsgegevens en regels die de klant had aangeleverd.</p>
+      <p>De 3D-scène en de iconen voor de verschillende opties zijn gemaakt door mijn mede-stagiair Bieke. Ik heb me voornamelijk gericht op de werking van de configurator en de koppeling tussen de keuzes van de gebruiker en het uiteindelijke product.</p>
+      <p>Helaas besloot de klant uiteindelijk niet verder te gaan met het project. Daardoor is de configurator niet live gegaan. De video op deze pagina laat wel zien aan welke functionaliteit ik heb gewerkt en hoe de configurator er tijdens de ontwikkeling uitzag.</p>
+      <figure class="project-detail-media project-video-placeholder"><video controls preload="metadata" playsinline poster="assets/ae_zonwering_configurator/zonwering_configurator.webp" aria-label="Demonstratie van de AE Zonwering-configurator"><source src="assets/ae_zonwering_configurator/zonwering_configurator_showcase.mp4" type="video/mp4">Je browser ondersteunt deze video niet.</video></figure>
+      <figure class="project-detail-media"><img src="assets/ae_zonwering_configurator/zonwering_configurator.webp" alt="Screenshot van de AE Zonwering-configurator met zonweringmodel en configuratieopties" loading="lazy"></figure>
     </section>
 
     <section class="section container" aria-labelledby="mijn-bijdrage">
@@ -49,6 +62,10 @@
     <div class="container footer-inner">
       <p>Luke Brunekreef</p>
       <a href="projects.html#projects">Terug naar projecten</a>
+      <a class="footer-linkedin" href="https://www.linkedin.com/in/luke-brunekreef-989250144/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn-profiel van Luke Brunekreef (opent in nieuw tabblad)">
+        <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><circle cx="3.5" cy="3.5" r="1.5"></circle><path d="M2 6.5h3v9H2zM7 6.5h3v1.1c.6-.8 1.4-1.3 2.7-1.3 2.7 0 3.3 1.8 3.3 4v5.2h-3v-4.6c0-1.1-.1-2-1.5-2-1.3 0-1.6 1-1.6 2v4.6H7z"></path></svg>
+        <span>LinkedIn</span>
+      </a>
     </div>
   </footer>
 </body>

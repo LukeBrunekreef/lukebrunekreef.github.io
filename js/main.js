@@ -4,26 +4,31 @@
 
   if (!menuButton || !navigation) return;
 
+  const setMenuButtonState = (isOpen) => {
+    menuButton.setAttribute('aria-expanded', String(isOpen));
+    menuButton.setAttribute('aria-label', isOpen ? 'Menu sluiten' : 'Menu openen');
+  };
+
   menuButton.addEventListener('click', () => {
     const isOpen = navigation.classList.toggle('is-open');
-    menuButton.setAttribute('aria-expanded', String(isOpen));
+    setMenuButtonState(isOpen);
   });
 
   navigation.addEventListener('click', (event) => {
     if (!event.target.closest('a')) return;
     navigation.classList.remove('is-open');
-    menuButton.setAttribute('aria-expanded', 'false');
+    setMenuButtonState(false);
   });
 
   document.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape' || !navigation.classList.contains('is-open')) return;
     navigation.classList.remove('is-open');
-    menuButton.setAttribute('aria-expanded', 'false');
+    setMenuButtonState(false);
     menuButton.focus();
   });
 
   window.matchMedia('(min-width: 761px)').addEventListener('change', () => {
     navigation.classList.remove('is-open');
-    menuButton.setAttribute('aria-expanded', 'false');
+    setMenuButtonState(false);
   });
 })();

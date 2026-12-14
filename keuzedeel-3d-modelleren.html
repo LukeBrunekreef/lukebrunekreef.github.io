@@ -3,8 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Keuzedeel en examen 3D-modelleren van Luke Brunekreef.">
-  <title>Keuzedeel en examen 3D-modelleren | Luke Brunekreef</title>
+  <meta name="description" content="Bekijk Blender-opdrachten van Luke Brunekreef rond Edit Mode, een casino-animatie, texturing en displacement maps.">
+  <title>Keuzedeel 3D-modelleren | Luke Brunekreef</title>
+  <link rel="canonical" href="https://lukebrunekreef.github.io/keuzedeel-3d-modelleren.html">
+  <meta property="og:title" content="Keuzedeel 3D-modelleren | Luke Brunekreef">
+  <meta property="og:description" content="Bekijk Blender-opdrachten van Luke Brunekreef rond Edit Mode, een casino-animatie, texturing en displacement maps.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lukebrunekreef.github.io/keuzedeel-3d-modelleren.html">
+  <meta property="og:image" content="https://lukebrunekreef.github.io/assets/keuzedeel_en_examen_3d_modelleren/texturing_en_displacement_maps/scene_render5.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -12,12 +19,16 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="site-logo" href="index.html" aria-label="Luke Brunekreef, home">LB<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <button class="menu-toggle" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+        <span class="menu-toggle-line" aria-hidden="true"></span>
+      </button>
       <nav class="site-nav" id="site-nav" aria-label="Hoofdnavigatie">
         <a href="projects.html#projects">Projecten</a>
         <a href="stage-iconfigure.html">Stage iConfigure</a>
-        <a href="projects.html#cv">CV</a>
-        <a href="projects.html#about">Over mij</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
@@ -32,37 +43,92 @@
     <section class="section container" aria-labelledby="edit-mode-basics">
       <div class="section-heading">
         <h2 id="edit-mode-basics">Edit Mode Basics</h2>
-        <p>Korte beschrijving van deze opdracht volgt.</p>
+        <p>Tijdens de eerste opdrachten van het keuzedeel hebben we de basisgereedschappen van Blender's Edit Mode verkend, waaronder Extrude, Inset, Loop Cut en Bevel. Daarnaast hebben we gewerkt met de modifiers Subdivision Surface en Solidify.</p>
       </div>
-      <div class="internship-gallery gallery-grid" role="group" aria-label="Galerij voor Edit Mode Basics">
-        <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Edit Mode Basics afbeelding 1 volgt">Afbeelding 1 volgt</figure>
-        <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Edit Mode Basics afbeelding 2 volgt">Afbeelding 2 volgt</figure>
-        <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Edit Mode Basics afbeelding 3 volgt">Afbeelding 3 volgt</figure>
-        <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Edit Mode Basics afbeelding 4 volgt">Afbeelding 4 volgt</figure>
+
+      <div class="section-heading">
+        <h3 class="project-category">Opdracht 1: Hamer</h3>
+        <p>De eerste opdracht was het modelleren van een hamer, opgebouwd uit twee afzonderlijke objecten. Hierbij lag de focus op het toepassen van de basisgereedschappen in Edit Mode om de gewenste vorm te creëren.</p>
+      </div>
+      <div class="internship-gallery gallery-grid media-gallery" role="group" aria-label="Afbeelding bij opdracht Hamer">
+        <figure class="gallery-item"><img src="assets/keuzedeel_en_examen_3d_modelleren/edit_mode_basics/hamer.webp" alt="3D-model van de hamer" loading="lazy"></figure>
+      </div>
+
+      <div class="section-heading">
+        <h3 class="project-category">Opdracht 2: Kaarshouder</h3>
+        <p>Voor de kaarshouder heb ik Subdivision Surface gebruikt om de vorm vloeiender en ronder te maken. Met de Solidify-modifier heb ik het model vervolgens extra dikte gegeven.</p>
+      </div>
+      <div class="internship-gallery gallery-grid media-gallery" role="group" aria-label="Afbeelding bij opdracht Kaarshouder">
+        <figure class="gallery-item"><img src="assets/keuzedeel_en_examen_3d_modelleren/edit_mode_basics/kaarshouder.webp" alt="3D-model van de kaarshouder" loading="lazy"></figure>
+      </div>
+
+      <div class="section-heading">
+        <h3 class="project-category">Opdracht 3: Boom</h3>
+        <p>Bij het modelleren van de boom heb ik Loop Cuts gebruikt om de vertakkingen en een natuurlijkere vorm op te bouwen. Daarna heb ik Subdivision Surface toegepast om de scherpe vormen te verzachten.</p>
+      </div>
+      <div class="internship-gallery gallery-grid media-gallery" role="group" aria-label="Afbeelding bij opdracht Boom">
+        <figure class="gallery-item"><img src="assets/keuzedeel_en_examen_3d_modelleren/edit_mode_basics/boom.webp" alt="3D-model van de boom" loading="lazy"></figure>
+      </div>
+
+      <div class="section-heading">
+        <h3 class="project-category">Opdracht 4: Toetsenbord</h3>
+        <p>Voor de vrije opdracht koos ik ervoor een toetsenbord te modelleren dat ik later kon gebruiken in mijn profielopdracht. Het model bestaat uit twee onderdelen: de behuizing en de toetsen. De toetsen zijn samen één mesh, gemodelleerd in Edit Mode. De tekens op de toetsen zijn aangebracht met een afbeelding van een echt toetsenbord.</p>
+      </div>
+      <div class="internship-gallery gallery-grid media-gallery" role="group" aria-label="Afbeelding bij opdracht Toetsenbord">
+        <figure class="gallery-item"><img src="assets/keuzedeel_en_examen_3d_modelleren/edit_mode_basics/keyboard.webp" alt="3D-model van het toetsenbord" loading="lazy"></figure>
       </div>
     </section>
 
     <section class="section container" aria-labelledby="casino-animatie">
       <div class="section-heading">
-        <h2 id="casino-animatie">Casino-animatie</h2>
-        <p>Korte beschrijving van deze opdracht volgt.</p>
+        <h2 id="casino-animatie">Casino-opdracht</h2>
+        <p>Voor deze opdracht was de briefing om twee versies van dezelfde animatie te maken: een korte animatie voor sociale media en een versie voor de HD-schermen in een casino. Twee dobbelstenen rollen het beeld in en eindigen samen op zeven ogen. De animatie moest aansluiten op een bestaand ontwerp en tussen de voor- en achtergrond worden geplaatst.</p>
+        <p class="project-copy-secondary">Voor de animatie heb ik Rigid Body Physics gebruikt om de dobbelstenen realistisch te laten rollen. Vervolgens heb ik twee renders gemaakt: een normale render en een aparte render met een Shadow Catcher. Door deze renders te combineren, ontstaat de rode gloed in de schaduw en kan de animatie in het bestaande ontwerp worden geïntegreerd.</p>
       </div>
-      <div class="internship-gallery gallery-grid" role="group" aria-label="Galerij voor de casino-animatie">
-        <figure class="project-image project-placeholder gallery-item gallery-video-item" role="img" aria-label="Videoplaceholder voor de casino-animatie">Video 16:9 volgt</figure>
-        <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Casino-animatie screenshot 1 volgt">Screenshot 1 volgt</figure>
-        <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Casino-animatie screenshot 2 volgt">Screenshot 2 volgt</figure>
+      <div class="internship-gallery gallery-grid media-gallery" role="group" aria-label="Galerij voor de casino-animatie">
+        <figure class="project-image gallery-item gallery-video-item"><video controls preload="none" playsinline aria-label="Casino-animatie met rollende dobbelstenen"><source src="assets/keuzedeel_en_examen_3d_modelleren/casino_animatie/casino_animatie.mp4" type="video/mp4">Je browser ondersteunt deze video niet.</video></figure>
+        <figure class="gallery-item"><video controls preload="none" playsinline aria-label="Korte casino-animatie voor sociale media"><source src="assets/keuzedeel_en_examen_3d_modelleren/casino_animatie/casino_animatie_socials.mp4" type="video/mp4">Je browser ondersteunt deze video niet.</video></figure>
       </div>
     </section>
 
     <section class="section container" aria-labelledby="texturing-displacement">
       <div class="section-heading">
-        <h2 id="texturing-displacement">Texturing en displacement maps</h2>
-        <p>Korte beschrijving van het materiaal- en textuurwerk volgt.</p>
+        <h2 id="texturing-displacement">Texturing</h2>
+        <p>Deze opdracht bestond uit drie onderdelen: het toepassen van een baksteentexture, het werken met een displacement map en het maken van eigen seamless textures.</p>
       </div>
-      <div class="internship-gallery gallery-grid" role="group" aria-label="Galerij voor texturing en displacement maps">
-        <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Texturing en displacement afbeelding 1 volgt">Afbeelding 1 volgt</figure>
-        <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Texturing en displacement afbeelding 2 volgt">Afbeelding 2 volgt</figure>
-        <figure class="project-image project-placeholder gallery-item" role="img" aria-label="Texturing en displacement afbeelding 3 volgt">Afbeelding 3 volgt</figure>
+
+      <div class="section-heading">
+        <h3 class="project-category">Opdracht 1: Bakstenen muur</h3>
+        <p>Als eerste oefening heb ik een baksteentexture toegepast op een muur. De texture, roughness map en bump map waren aangeleverd door de docent. Ik heb de UV-map aangepast zodat de stenen netjes op het oppervlak aansluiten.</p>
+      </div>
+      <div class="internship-gallery gallery-grid media-gallery" role="group" aria-label="Resultaat van de baksteentexture op een muur">
+        <figure class="gallery-item"><img src="assets/keuzedeel_en_examen_3d_modelleren/texturing_en_displacement_maps/muur.webp" alt="Baksteentexture toegepast op een muurmodel" loading="lazy"></figure>
+      </div>
+
+      <div class="section-heading">
+        <h3 class="project-category">Opdracht 2: Displacement map</h3>
+        <p>Bij de tweede opdracht heb ik gewerkt met een displacement map. Dit is een grijswaardenafbeelding waarmee Blender hoogteverschillen in een oppervlak kan aanbrengen. Donkere en lichte delen worden daarbij op verschillende hoogtes weergegeven.</p>
+        <p class="project-copy-secondary">Om voldoende detail te krijgen, heb ik het model extra geometrie gegeven met een Subdivision Surface-modifier. Zo kon de displacement map het oppervlak nauwkeuriger vervormen.</p>
+      </div>
+      <div class="internship-gallery gallery-grid media-gallery" role="group" aria-label="Resultaat van de displacement map">
+        <figure class="gallery-item"><img src="assets/keuzedeel_en_examen_3d_modelleren/texturing_en_displacement_maps/displacement.webp" alt="Twee oppervlakken met zichtbaar displacementresultaat" loading="lazy"></figure>
+      </div>
+
+      <div class="section-heading">
+        <h3 class="project-category">Opdracht 3: Zelfgemaakte seamless textures</h3>
+        <p>Voor de laatste opdracht heb ik vier seamless textures gemaakt op basis van foto's die ik zelf heb genomen. De foto's tonen gras bij de school, asfalt bij de Albert Heijn, een gipsmuur op school en de voetmat bij de draaideur van de schoolingang.</p>
+        <p class="project-copy-secondary">Ik heb de foto's in Photoshop bewerkt om herhalende textures te maken, samen met bijbehorende roughness- en bump maps. Daarbij heb ik de volgende stappen doorlopen:</p>
+        <ol class="project-steps">
+          <li>De texture bijsnijden tot een vierkant.</li>
+          <li>De Offset-functie gebruiken om de randen naar het midden te verplaatsen en zichtbare naden met de Stamp Tool weg te werken.</li>
+          <li>Een grijswaardenversie maken voor de roughness map. Hiermee bepaal je hoe glad of ruw een oppervlak eruitziet.</li>
+          <li>Het contrast verhogen voor de bump map, zodat hoogteverschillen in het oppervlak zichtbaar worden.</li>
+        </ol>
+        <p>Tot slot heb ik de textures in Blender toegepast op een model en een HDRI gebruikt voor de belichting, zodat het resultaat goed zichtbaar was.</p>
+      </div>
+      <div class="internship-gallery gallery-grid media-gallery" role="group" aria-label="Renders van de zelfgemaakte seamless textures in Blender">
+        <figure class="gallery-item"><img src="assets/keuzedeel_en_examen_3d_modelleren/texturing_en_displacement_maps/balls_render3.webp" alt="Vier bollen met de zelfgemaakte gras-, asfalt-, gips- en voetmattextures in Blender" loading="lazy"></figure>
+        <figure class="gallery-item"><img src="assets/keuzedeel_en_examen_3d_modelleren/texturing_en_displacement_maps/scene_render5.webp" alt="Blenderscène met toegepaste seamless textures op grond en object" loading="lazy"></figure>
       </div>
     </section>
   </main>
@@ -71,6 +137,10 @@
     <div class="container footer-inner">
       <p>Luke Brunekreef</p>
       <a href="projects.html#projects">Terug naar projecten</a>
+      <a class="footer-linkedin" href="https://www.linkedin.com/in/luke-brunekreef-989250144/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn-profiel van Luke Brunekreef (opent in nieuw tabblad)">
+        <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><circle cx="3.5" cy="3.5" r="1.5"></circle><path d="M2 6.5h3v9H2zM7 6.5h3v1.1c.6-.8 1.4-1.3 2.7-1.3 2.7 0 3.3 1.8 3.3 4v5.2h-3v-4.6c0-1.1-.1-2-1.5-2-1.3 0-1.6 1-1.6 2v4.6H7z"></path></svg>
+        <span>LinkedIn</span>
+      </a>
     </div>
   </footer>
 </body>
